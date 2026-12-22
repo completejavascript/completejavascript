@@ -11,7 +11,7 @@ I build **developer tools** and write about **JavaScript & Web Engineering**.
 ### 🛠️ I build tools for everyone
 A growing collection of free & premium tools to improve developer productivity.
 
-👉 **Tools:** https://toolskitplus.com
+👉 **Tools:** https://tools.completejavascript.com
 
 ### 🚀 What I focus on
 - Frontend & Backend Web Development
@@ -21,5 +21,5 @@ A growing collection of free & premium tools to improve developer productivity.
 ### 📬 Connect with me
 - Portfolio: https://about.phamvanlam.com
 - Blog: https://completejavascript.com
-- Tools: https://toolskitplus.com
+- Tools: https://tools.completejavascript.com
 - GitHub: https://github.com/completejavascript
